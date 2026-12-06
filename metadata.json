@@ -1,0 +1,6 @@
+{
+  "name": "ThinkCode – AI Socratic Debugging Tutor",
+  "description": "An AI-powered Socratic programming education and debugging platform that guides students to discover and understand coding errors independently.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
